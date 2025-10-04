@@ -1,0 +1,6 @@
+__pycache__/
+.env
+env/
+scamguard_env/
+env.bak/
+scamguard_env.bak/
